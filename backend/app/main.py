@@ -6,6 +6,8 @@ from app import models
 from app.routers.questions import router as questions_router
 from app.routers.reviews import router as reviews_router
 from app.routers.exams import router as exams_router
+from app.routers.documents import router as documents_router
+
 
 
 
@@ -18,6 +20,7 @@ app = FastAPI(
 app.include_router(questions_router)
 app.include_router(reviews_router)
 app.include_router(exams_router)
+app.include_router(documents_router)
 
 @app.get("/")
 def home():

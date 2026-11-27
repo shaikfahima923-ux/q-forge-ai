@@ -1,0 +1,8 @@
+
+# Environment and Python files
+.env
+**/.env
+venv/
+.venv/
+__pycache__/
+*.pyc
