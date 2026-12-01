@@ -1,8 +1,24 @@
 
-# Environment and Python files
+# Environment and secrets
 .env
+.env.*
+!.env.example
 **/.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyc
+
+# Virtual environments
 venv/
 .venv/
-__pycache__/
-*.pyc
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# macOS
+.DS_Store
