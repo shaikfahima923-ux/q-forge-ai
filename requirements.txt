@@ -10,3 +10,7 @@ pwdlib[argon2]
 pytest
 httpx
 python-dotenv
+google-genai
+pypdf
+python-pptx
+python-multipart
